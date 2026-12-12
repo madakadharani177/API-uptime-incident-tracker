@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import './index.css';
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE =
+  (import.meta.env.VITE_API_URL || 'http://localhost:5000').replace(/\/+$/, '') + '/api';
 
 export default function App() {
   const [services, setServices] = useState([]);
