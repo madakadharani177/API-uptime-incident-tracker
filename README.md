@@ -57,15 +57,18 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application built
 ### Incident History & Resolution
 ![Incident History and Resolution](./screenshots/4-incident-history.png)
 
+
 ## 5. Security & Reliability Considerations
 - Mongoose schemas enforce required fields, enum values (`Operational`, `Degraded`, `Down` for services; `Investigating`, `Identified`, `Resolved` for incidents), and structured data storage in MongoDB Atlas.
 - Express `cors` middleware restricts cross-origin requests, while sensitive environment variables (`MONGO_URI`, `VITE_API_URL`) stay isolated via `.env` and Render environment settings.
 - Health-check probes use explicit request timeouts and `try/catch` error handling so unreachable or slow endpoints return clear status/latency responses without crashing the server.
 
+
 ## 6. Future Enhancements
 - Add scheduled background health checks (`node-cron`) with historical latency graphs and SLA uptime percentages.
 - Integrate automated alerts (email, Slack, or webhooks) when a service moves to `Degraded` or `Down`.
 - Add authentication and role-based access control for managing services and resolving incidents.
+
 
 ## 7. AI Development Experience (Code0 VS Code Extension)
 - Installed and signed into the **Code0 (`frigga.code0`)** extension in VS Code and connected the `API-uptime-incident-tracker` repository to explore the project structure and inspect commits via **Git Tree**.
